@@ -359,3 +359,10 @@ img{filter:none}
 footer{background:#f5f5f7;color:#0a0a0b}
 footer .logo em,.foot-tag,footer .label{color:#a8823a}
 .dock-btn.play{color:#fff}
+/* ---------- logo alignment fix ---------- */
+.logo{align-items:baseline;white-space:nowrap}
+.logo .mark{align-self:center}
+.logo em{transform:translateY(.06em) rotate(-5deg);margin-left:.08em;font-size:1.05em}
+.foot-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.foot-logo{font-size:clamp(44px,5.6vw,104px)}
+@media (max-width:1024px){.foot-grid{grid-template-columns:1fr}.foot-logo{font-size:clamp(40px,11vw,96px)}}
